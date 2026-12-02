@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use imprintomeR, please cite it using the metadata below."
+message: "If you use imprintomeR, please cite the article in preferred-citation (Bioinformatics, 2026). The software is archived at Zenodo."
 type: software
 title: "imprintomeR: An R Package for Methylation Array-Based Imprinting Disturbance Analysis"
 authors:
@@ -35,3 +35,19 @@ abstract: >-
   preprocessing, sample-level imprinting deviation scores (IDS and Angle),
   per-ICR calls with a multi-locus summary, reference centring on control
   samples, and plots including polar, radar and per-ICR heatmaps.
+preferred-citation:
+  type: article
+  title: "imprintomeR: An R Package for Methylation Array-Based Imprinting Disturbance Analysis"
+  authors:
+    - family-names: Jin
+      given-names: Hongjian
+      orcid: "https://orcid.org/0000-0003-3833-7170"
+    - family-names: Wu
+      given-names: Gang
+      orcid: "https://orcid.org/0000-0002-1678-5864"
+  journal: "Bioinformatics"
+  year: 2026
+  date-published: 2026-12-02
+  number: "btag904"
+  doi: 10.1093/bioinformatics/btag904
+  url: "https://doi.org/10.1093/bioinformatics/btag904"
