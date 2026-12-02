@@ -519,7 +519,7 @@ sessionInfo()
 #> 
 #> loaded via a namespace (and not attached):
 #>  [1] gtable_0.3.6          beeswarm_0.4.0        circlize_0.4.18      
-#>  [4] shape_1.4.6.1         rjson_0.2.23          xfun_0.62            
+#>  [4] shape_1.4.6.1         rjson_0.2.23          xfun_0.63            
 #>  [7] bslib_0.12.0          ggplot2_4.0.4         GlobalOptions_0.1.4  
 #> [10] ggrepel_0.9.8         vctrs_0.7.3           tools_4.6.2          
 #> [13] generics_0.1.4        stats4_4.6.2          parallel_4.6.2       

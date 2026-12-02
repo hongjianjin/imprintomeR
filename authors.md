@@ -10,16 +10,18 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/hongjianjin/imprintomeR/blob/main/DESCRIPTION)
+[`inst/CITATION`](https://github.com/hongjianjin/imprintomeR/blob/main/inst/CITATION)
 
-Jin H, Wu G (2026). *imprintomeR: Quantitative Analysis and
-Visualization of Genomic Imprinting from DNA Methylation Arrays*. R
-package version 1.6.1, <https://hongjianjin.github.io/imprintomeR/>.
+Jin H, Wu G (2026). imprintomeR: An R Package for Methylation
+Array-Based Imprinting Disturbance Analysis. Bioinformatics, btag904.
+https://doi.org/10.1093/bioinformatics/btag904
 
-    @Manual{,
-      title = {imprintomeR: Quantitative Analysis and Visualization of Genomic Imprinting from DNA Methylation Arrays},
+    @Article{Jin2026imprintomeR,
+      title = {{imprintomeR}: An {R} Package for Methylation Array-Based Imprinting Disturbance Analysis},
       author = {Hongjian Jin and Gang Wu},
+      journal = {Bioinformatics},
       year = {2026},
-      note = {R package version 1.6.1},
-      url = {https://hongjianjin.github.io/imprintomeR/},
+      pages = {btag904},
+      doi = {10.1093/bioinformatics/btag904},
+      url = {https://doi.org/10.1093/bioinformatics/btag904},
     }

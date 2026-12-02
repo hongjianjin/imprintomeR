@@ -827,7 +827,7 @@ sessionInfo()
 #>  [22] doRNG_1.8.6.3                                     
 #>  [23] zip_3.0.2                                         
 #>  [24] askpass_1.2.1                                     
-#>  [25] DBI_1.3.0                                         
+#>  [25] DBI_1.4.0                                         
 #>  [26] RColorBrewer_1.1-3                                
 #>  [27] abind_1.4-8                                       
 #>  [28] quadprog_1.5-8                                    
@@ -868,7 +868,7 @@ sessionInfo()
 #>  [63] Rcpp_1.1.2                                        
 #>  [64] glue_1.8.1                                        
 #>  [65] SparseArray_1.12.3                                
-#>  [66] xfun_0.62                                         
+#>  [66] xfun_0.63                                         
 #>  [67] MatrixGenerics_1.24.0                             
 #>  [68] dplyr_1.2.1                                       
 #>  [69] HDF5Array_1.40.0                                  
@@ -881,7 +881,7 @@ sessionInfo()
 #>  [76] R6_2.6.1                                          
 #>  [77] textshaping_1.1.0                                 
 #>  [78] colorspace_2.1-4                                  
-#>  [79] RSQLite_3.53.3                                    
+#>  [79] RSQLite_3.54.1                                    
 #>  [80] cigarillo_1.2.1                                   
 #>  [81] h5mread_1.4.1                                     
 #>  [82] minfiData_0.58.0                                  

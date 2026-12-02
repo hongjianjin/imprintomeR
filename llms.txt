@@ -3,6 +3,11 @@
 **Website:** <https://hongjianjin.github.io/imprintomeR/> (function
 reference, vignettes, guides and worked examples)
 
+**Citation:** Jin H, Wu G. imprintomeR: An R Package for Methylation
+Array-Based Imprinting Disturbance Analysis. *Bioinformatics* 2026;
+btag904.
+[doi:10.1093/bioinformatics/btag904](https://doi.org/10.1093/bioinformatics/btag904)
+
 imprintomeR measures and visualizes genomic imprinting disturbance from
 Illumina 450K, EPICv1 and EPICv2 methylation arrays. Starting from IDAT
 files, it runs quality control (QC) and preprocessing, then scores each
@@ -408,9 +413,15 @@ Hospital, Memphis, TN 38105, USA.
   code you ran and the error message.
 - **Other enquiries:** email the maintainer, Hongjian Jin
   (<hongjian.jin@stjude.org>).
-- **Citing imprintomeR:** use the “Cite this repository” button on
-  GitHub (from `CITATION.cff`) or the Zenodo DOI
-  [10.5281/zenodo.23741652](https://doi.org/10.5281/zenodo.23741652).
+- **Citing imprintomeR:** please cite the article: Jin H, Wu G.
+  imprintomeR: An R Package for Methylation Array-Based Imprinting
+  Disturbance Analysis. *Bioinformatics* 2026; btag904.
+  [doi:10.1093/bioinformatics/btag904](https://doi.org/10.1093/bioinformatics/btag904).
+  In R, `citation("imprintomeR")` prints it. The software itself is
+  archived at Zenodo,
+  [10.5281/zenodo.23741652](https://doi.org/10.5281/zenodo.23741652)
+  (all versions); the “Cite this repository” button on GitHub gives
+  both.
 
 ## SessionInfo
 
