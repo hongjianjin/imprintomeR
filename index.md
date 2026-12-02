@@ -52,7 +52,7 @@ guide](https://hongjianjin.github.io/imprintomeR/articles/command-line.html)).
 - [Plots](#plots)
 - [Documentation](#documentation)
 - [Test Suite](#test-suite)
-- [Maintainers](#maintainers) · [Contact](#contact) ·
+- [Maintainer](#maintainer) · [How to Cite](#how-to-cite) ·
   [SessionInfo](#sessioninfo)
 
 ## Installation
@@ -397,31 +397,27 @@ normalization, probeset annotation, genome routing, scoring, reference
 centring, per-ICR calls, uncertainty, plotting and export:
 `devtools::test("path/to/imprintomeR")`.
 
-## Maintainers
+## Maintainer
 
-- **Hongjian Jin** (maintainer), <hongjian.jin@stjude.org>, ORCID
-  [0000-0003-3833-7170](https://orcid.org/0000-0003-3833-7170)
+Hongjian Jin, <hongjian.jin@stjude.org> (ORCID
+[0000-0003-3833-7170](https://orcid.org/0000-0003-3833-7170)), Center
+for Applied Bioinformatics, St. Jude Children’s Research Hospital,
+Memphis, TN 38105, USA.
 
-Center for Applied Bioinformatics, St. Jude Children’s Research
-Hospital, Memphis, TN 38105, USA.
+Report bugs, questions and feature requests at
+<https://github.com/hongjianjin/imprintomeR/issues>, with the
+imprintomeR version (`packageVersion("imprintomeR")`), the code you ran
+and the error message.
 
-## Contact
+## How to Cite
 
-- **Bug reports, questions and feature requests:** open an issue at
-  <https://github.com/hongjianjin/imprintomeR/issues>, with the
-  imprintomeR version (`packageVersion("imprintomeR")`), the command or
-  code you ran and the error message.
-- **Other enquiries:** email the maintainer, Hongjian Jin
-  (<hongjian.jin@stjude.org>).
-- **Citing imprintomeR:** please cite the article: Jin H, Wu G.
-  imprintomeR: An R Package for Methylation Array-Based Imprinting
-  Disturbance Analysis. *Bioinformatics* 2026; btag904.
-  [doi:10.1093/bioinformatics/btag904](https://doi.org/10.1093/bioinformatics/btag904).
-  In R, `citation("imprintomeR")` prints it. The software itself is
-  archived at Zenodo,
-  [10.5281/zenodo.23741652](https://doi.org/10.5281/zenodo.23741652)
-  (all versions); the “Cite this repository” button on GitHub gives
-  both.
+Jin H, Wu G. imprintomeR: An R Package for Methylation Array-Based
+Imprinting Disturbance Analysis. *Bioinformatics* 2026; btag904.
+<https://doi.org/10.1093/bioinformatics/btag904>
+
+`citation("imprintomeR")` prints this reference in R. The software is
+archived at Zenodo:
+[10.5281/zenodo.23741652](https://doi.org/10.5281/zenodo.23741652).
 
 ## SessionInfo
 
