@@ -7,10 +7,9 @@ bibentry(
   year = "2026",
   pages = "btag904",
   doi = "10.1093/bioinformatics/btag904",
-  url = "https://doi.org/10.1093/bioinformatics/btag904",
   header = "To cite imprintomeR in publications, please use:",
   textVersion = paste(
-    "Jin H, Wu G (2026). imprintomeR: An R Package for Methylation Array-Based Imprinting",
-    "Disturbance Analysis. Bioinformatics, btag904. https://doi.org/10.1093/bioinformatics/btag904"
+    "Jin H, Wu G. imprintomeR: An R Package for Methylation Array-Based Imprinting",
+    "Disturbance Analysis. Bioinformatics 2026; btag904. https://doi.org/10.1093/bioinformatics/btag904"
   )
 )
