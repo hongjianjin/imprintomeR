@@ -73,7 +73,8 @@ install them first with
 `sudo apt-get install libcurl4-openssl-dev libssl-dev libxml2-dev`.
 `pak::pak("hongjianjin/imprintomeR")` also works. Optional packages
 (`Suggests`) are needed only for some functions, which say so when one
-is missing.
+is missing; on Linux, the optional ragg package (PNG output) also needs
+`sudo apt-get install libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libtiff-dev libjpeg-dev`.
 
 The annotation files (about 52 MB: probe annotation and the ICR probe
 panels, hg19 and hg38) are installed with the package under
