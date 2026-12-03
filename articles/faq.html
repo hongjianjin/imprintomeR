@@ -39,6 +39,7 @@
     <li><h6 class="dropdown-header" data-toc-skip>Guides</h6></li>
     <li><a class="dropdown-item" href="../articles/qc.html">Quality control and preprocessing (MethQcSet)</a></li>
     <li><a class="dropdown-item" href="../articles/analysis.html">Imprinting analysis (ImprintomeSet)</a></li>
+    <li><a class="dropdown-item" href="../articles/tumor-samples.html">Interpreting imprinting results in tumor samples</a></li>
     <li><a class="dropdown-item" href="../articles/plots.html">Visualization</a></li>
     <li><a class="dropdown-item" href="../articles/imprintomeset-results-export.html">ImprintomeSet Visualization Gallery</a></li>
     <li><a class="dropdown-item" href="../articles/probesets.html">Bundled probesets</a></li>
@@ -139,6 +140,8 @@ multi-locus (MLID) flag mean?</a></li>
 sample-level IDS calls agree with the per-ICR calls?</a></li>
 </ul>
 </li>
+<li><a href="#how-to-interpret-imprinting-results-in-tumor-samples">How
+to interpret imprinting results in tumor samples</a></li>
 <li>
 <a href="#practical-questions">Practical questions</a>
 <ul>
@@ -244,7 +247,9 @@ selected-panel intervals so wide?</a>).</p>
 </h3>
 <p>0.2 is the package default and an <strong>exploratory</strong>
 screening convention, not a calibrated diagnostic threshold. Whether it
-suits your data depends on where your controls lie.</p>
+suits your data depends on where your controls lie. In tumor samples,
+purity and copy number also move the calls; see <a href="tumor-samples.html">Interpreting imprinting results in tumor
+samples</a>.</p>
 <ol style="list-style-type: decimal">
 <li><p><strong>Look at the controls first.</strong> Plot or list the
 control IDS values. If nearly all controls lie below 0.2 with some
@@ -465,7 +470,8 @@ array-defined MLID (benchmark GSE78773: 16/21 MLID, 2/16 single-locus,
 <li>In <strong>tumor tissue</strong> it mostly reflects somatic
 methylation change and can be set in most tumors, and in some normal
 tissue samples too. Always report the flag rate in the controls next to
-it, and confirm constitutional MLID in blood or germline DNA.</li>
+it, and confirm constitutional MLID in blood or germline DNA. Tumor
+purity and copy number also affect the flag; see <a href="tumor-samples.html">tumor samples</a>.</li>
 <li>With <strong>controls from another study</strong>, batch offsets
 produce spurious multi-locus calls; use same-study, same-processing
 controls.</li>
@@ -479,8 +485,39 @@ across a range of cutoffs: lower cutoffs flag samples without a per-ICR
 call, higher cutoffs miss samples that have one. Both use the same
 probes, so agreement shows consistency, not validation. For locus-level
 conclusions, prefer the per-ICR calls.</p>
-<hr>
 </div>
+</div>
+<div class="section level2">
+<h2 id="how-to-interpret-imprinting-results-in-tumor-samples">How to interpret imprinting results in tumor samples<a class="anchor" aria-label="anchor" href="#how-to-interpret-imprinting-results-in-tumor-samples"></a>
+</h2>
+<p>imprintomeR scores imprinting disturbance in normal and patient
+samples alike. Tumor tissue adds two things to keep in mind: a call also
+reflects copy number and tumor purity, not only epigenetic change. In
+TCGA (adult tumors, 450K arrays), two thirds of the chr11p15 “Imprinting
+Alteration” calls sat in 11p15 loss of heterozygosity (LOH), and tumors
+with 11p15 LOH were called altered in 3% below purity 0.4 and in 94% at
+purity 0.8 or above. The data, tables and figures are in <a href="tumor-samples.html">Interpreting imprinting results in tumor
+samples</a>. In practice:</p>
+<ul>
+<li>
+<strong>A call means something at any purity; a missing call does
+not.</strong> Treat a “normal” call at purity below about 0.6 as “not
+called”, and as weak evidence up to 0.8.</li>
+<li>
+<strong>Check copy number before calling a positive result
+epigenetic.</strong> In TCGA, 97% of tumors with the
+<code>Pat-Gain+Mat-Loss</code> label had 11p15 LOH, against 5% with
+<code>Pat-Loss</code>. Copy-neutral LOH is invisible to copy-number
+profiles from array intensities.</li>
+<li>
+<strong>Use controls from the same tissue and processing.</strong>
+Against the fixed 0.5 reference, some ICRs are called in about half of
+tumors at any purity, so per-ICR calls without controls are
+exploratory.</li>
+<li>
+<strong>Record purity</strong> and report it next to the calls.</li>
+</ul>
+<hr>
 </div>
 <div class="section level2">
 <h2 id="practical-questions">Practical questions<a class="anchor" aria-label="anchor" href="#practical-questions"></a>

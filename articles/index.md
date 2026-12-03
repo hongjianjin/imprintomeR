@@ -13,6 +13,8 @@
   (MethQcSet)](https://hongjianjin.github.io/imprintomeR/articles/qc.md):
 - [Imprinting analysis
   (ImprintomeSet)](https://hongjianjin.github.io/imprintomeR/articles/analysis.md):
+- [Interpreting imprinting results in tumor
+  samples](https://hongjianjin.github.io/imprintomeR/articles/tumor-samples.md):
 - [Visualization](https://hongjianjin.github.io/imprintomeR/articles/plots.md):
 - [ImprintomeSet Visualization
   Gallery](https://hongjianjin.github.io/imprintomeR/articles/imprintomeset-results-export.md):
