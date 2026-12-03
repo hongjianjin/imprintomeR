@@ -26,6 +26,7 @@ articles:
   contents:
   - articles/qc
   - articles/analysis
+  - articles/tumor-samples
   - articles/plots
   - imprintomeset-results-export
   - articles/probesets

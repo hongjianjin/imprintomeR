@@ -27,6 +27,7 @@ Written for imprintomeR 1.6.0.
   - [How should I read IC1/IC2 calls on chr11p15?](#how-should-i-read-ic1ic2-calls-on-chr11p15)
   - [What does the multi-locus (MLID) flag mean?](#what-does-the-multi-locus-mlid-flag-mean)
   - [Do sample-level IDS calls agree with the per-ICR calls?](#do-sample-level-ids-calls-agree-with-the-per-icr-calls)
+- [How to interpret imprinting results in tumor samples](#how-to-interpret-imprinting-results-in-tumor-samples)
 - [Practical questions](#practical-questions)
   - [My beta file is too large to load](#my-beta-file-is-too-large-to-load)
   - [How do I make a readable per-ICR heatmap for hundreds of samples?](#how-do-i-make-a-readable-per-icr-heatmap-for-hundreds-of-samples)
@@ -81,6 +82,8 @@ Caution for the selected panel: its paternal gametic axis has only two ICRs (H19
 
 0.2 is the package default and an **exploratory** screening convention, not a calibrated
 diagnostic threshold. Whether it suits your data depends on where your controls lie.
+In tumor samples, purity and copy number also move the calls; see
+[Interpreting imprinting results in tumor samples](tumor-samples.html).
 
 1. **Look at the controls first.** Plot or list the control IDS values. If nearly all controls lie
    below 0.2 with some margin, 0.2 is a reasonable starting point; if several controls approach or
@@ -223,7 +226,8 @@ is excluded). It is an algorithmic summary, not a diagnosis.
   MLID, 2/16 single-locus, 0/39 controls flagged).
 - In **tumor tissue** it mostly reflects somatic methylation change and can be set in most tumors,
   and in some normal tissue samples too. Always report the flag rate in the controls next to it,
-  and confirm constitutional MLID in blood or germline DNA.
+  and confirm constitutional MLID in blood or germline DNA. Tumor purity and copy number also
+  affect the flag; see [tumor samples](tumor-samples.html).
 - With **controls from another study**, batch offsets produce spurious multi-locus calls; use
   same-study, same-processing controls.
 
@@ -233,6 +237,25 @@ On chr11p15, compare "IDS ≥ cutoff" with "has an IC1 or IC2 call" across a ran
 cutoffs flag samples without a per-ICR call, higher cutoffs miss samples that have one. Both use the
 same probes, so agreement shows consistency, not validation. For locus-level conclusions, prefer the
 per-ICR calls.
+
+## How to interpret imprinting results in tumor samples
+
+imprintomeR scores imprinting disturbance in normal and patient samples alike. Tumor tissue adds two
+things to keep in mind: a call also reflects copy number and tumor purity, not only epigenetic change.
+In TCGA (adult tumors, 450K arrays), two thirds of the chr11p15 "Imprinting Alteration" calls sat in
+11p15 loss of heterozygosity (LOH), and tumors with 11p15 LOH were called altered in 3% below purity
+0.4 and in 94% at purity 0.8 or above. The data, tables and figures are in
+[Interpreting imprinting results in tumor samples](tumor-samples.html). In practice:
+
+- **A call means something at any purity; a missing call does not.** Treat a "normal" call at
+  purity below about 0.6 as "not called", and as weak evidence up to 0.8.
+- **Check copy number before calling a positive result epigenetic.** In TCGA, 97% of tumors with
+  the `Pat-Gain+Mat-Loss` label had 11p15 LOH, against 5% with `Pat-Loss`. Copy-neutral LOH is
+  invisible to copy-number profiles from array intensities.
+- **Use controls from the same tissue and processing.** Against the fixed 0.5 reference, some ICRs
+  are called in about half of tumors at any purity, so per-ICR calls without controls are
+  exploratory.
+- **Record purity** and report it next to the calls.
 
 ---
 
