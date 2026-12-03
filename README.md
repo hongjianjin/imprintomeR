@@ -49,7 +49,7 @@ if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocMana
 BiocManager::install(c("remotes", "hongjianjin/imprintomeR"))
 ```
 
-On Linux, Bioconductor packages are compiled from source and need the curl, OpenSSL and libxml2 development libraries; on Debian or Ubuntu, install them first with `sudo apt-get install libcurl4-openssl-dev libssl-dev libxml2-dev`. `pak::pak("hongjianjin/imprintomeR")` also works. Optional packages (`Suggests`) are needed only for some functions, which say so when one is missing.
+On Linux, Bioconductor packages are compiled from source and need the curl, OpenSSL and libxml2 development libraries; on Debian or Ubuntu, install them first with `sudo apt-get install libcurl4-openssl-dev libssl-dev libxml2-dev`. `pak::pak("hongjianjin/imprintomeR")` also works. Optional packages (`Suggests`) are needed only for some functions, which say so when one is missing; on Linux, the optional ragg package (PNG output) also needs `sudo apt-get install libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libtiff-dev libjpeg-dev`.
 
 The annotation files (about 52 MB: probe annotation and the ICR probe panels, hg19 and hg38) are installed with the package under `inst/extdata/`; if one is missing, imprintomeR prints a note when it loads and `setup_imprintome_data()` downloads it.
 

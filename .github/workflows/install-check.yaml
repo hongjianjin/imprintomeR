@@ -67,6 +67,10 @@ jobs:
                               warning = function(w) stop("Quick start warning: ", conditionMessage(w)))
           stopifnot(file.exists("polar.pdf"), dir.exists("imprintome_results"), dir.exists("qc_output"))
 
+      - name: System libraries for ragg (Linux; ragg and systemfonts are compiled from source)
+        if: runner.os == 'Linux'
+        run: sudo apt-get install -y libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libtiff-dev libjpeg-dev
+
       - name: Install the companion script's extra package (ragg, for PNG output without X11)
         shell: Rscript {0}
         run: BiocManager::install("ragg", ask = FALSE, update = FALSE)
